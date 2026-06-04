@@ -1,8 +1,10 @@
-## Hi there 👋
+#
 
+## What i do 
+I enjoy solving real-world problems using the latest AI technologies. I have experience building advanced RAG pipelines, LLMOps, AI-powered chatbots and agentic workflows, MCP-based applications, API integrations, and vector database solutions. With a strong foundation in machine learning and deep learning, I am currently working in the Generative AI space, developing scalable applications and architectures powered by Large Language Models (LLMs).
 <!--
 **yashpawar87/yashpawar87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+      
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
