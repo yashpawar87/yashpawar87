@@ -1,5 +1,3 @@
-#
-
 ## What i do 
 I enjoy solving real-world problems using the latest AI technologies. I have experience building advanced RAG pipelines, LLMOps, AI-powered chatbots and agentic workflows, MCP-based applications, API integrations, and vector database solutions. With a strong foundation in machine learning and deep learning, I am currently working in the Generative AI space, developing scalable applications and architectures powered by Large Language Models (LLMs).
 <!--
